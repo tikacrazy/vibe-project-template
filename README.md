@@ -37,9 +37,9 @@ This project was vibe-coded: designed and reviewed by me, with an AI assistant (
 
 Issues and pull requests are welcome!
 
-## ☕ Support
+## ⭐ Support
 
-If this saves you time, consider [supporting my work](https://github.com/tikacrazy) ❤️, or just give it a ⭐.
+If this saves you time, give the repo a ⭐, report bugs or share it with a friend.
 
 ## 📄 License
 
